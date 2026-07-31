@@ -1,0 +1,22 @@
+/* Đảm bảo toolbar và nội dung CKEditor hiện rõ trên nền tối */
+
+.ck.ck-editor {
+    color: #000 !important;
+}
+
+
+/* Đặt chiều cao tối thiểu cho khung soạn thảo CKEditor */
+
+.ck-editor__editable_inline {
+    min-height: 250px !important;
+}
+
+.ck-editor__editable_inline {
+    min-height: 200px;
+    background-color: #0f172a !important;
+    color: #ffffff !important;
+}
+
+.ck.ck-toolbar {
+    background-color: #f1f5f9 !important;
+}
